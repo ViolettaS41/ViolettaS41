@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi, I'm Violetta 👋  
+Junior Frontend Developer (React, Vue) | Aspiring Fullstack Developer
 
-<!--
-**ViolettaS41/ViolettaS41** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a junior frontend developer working with React and Vue.js.  
+Currently building a fullstack web application (diploma project) using React and Python (FastAPI).  
+I enjoy creating interactive user interfaces and working with real-world application logic.  
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Frontend:**
+- React (primary)
+- Vue.js
+- HTML, CSS, JavaScript
+
+**Backend:**
+- Python, FastAPI
+
+**Database:**
+- MySQL / SQLite
+
+**Tools:**
+- Git, GitHub, VS Code, Cursor
+
+ ### 📨 How to reach me
+ Web-site: https://fullstack-frontend-developer.vercel.app/
