@@ -8,7 +8,7 @@ I enjoy creating interactive user interfaces and working with real-world applica
 ### 🛠 Tech Stack
 
 **Frontend:**
-- React (primary)
+- React 
 - Vue.js
 - HTML, CSS, JavaScript
 
@@ -16,7 +16,7 @@ I enjoy creating interactive user interfaces and working with real-world applica
 - Python, FastAPI
 
 **Database:**
-- MySQL / SQLite
+- MySQL 
 
 **Tools:**
 - Git, GitHub, VS Code, Cursor
